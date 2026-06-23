@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dell Inventory Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Dell Inventory Management System</h1>
+
+        <h2>Current Inventory</h2>
+        <ul id="inventoryList"></ul>
+
+        <input type="text" id="productInput" placeholder="Enter Product Name">
+
+        <div class="buttons">
+            <button onclick="addProduct()">Add Product</button>
+            <button onclick="removeProduct()">Remove Product</button>
+            <button onclick="checkAvailability()">Check Stock</button>
+        </div>
+
+        <p id="result"></p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
